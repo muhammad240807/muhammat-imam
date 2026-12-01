@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Toko Hilma Jaya 2 – Warung Sembako lengkap, murah, dan terdekat di Kali Dadi, Kec. Kalirejo, Lampung Tengah. Cek katalog barang, daftar harga terbaru, dan pesan langsung via WhatsApp." />
+  <title>Toko Hilma Jaya 2 – Warung Sembako Lengkap &amp; Terpercaya</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <!-- Header & Navigasi -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Toko Hilma Jaya 2">
+        <span class="brand-logo" aria-hidden="true">🛒</span>
+        <div class="brand-text">
+          <span class="brand-name">Toko Hilma Jaya 2</span>
+          <span class="brand-sub">Warung Sembako Keluarga</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi Utama">
+        <a href="#beranda" class="nav-link">Beranda</a>
+        <a href="#katalog" class="nav-link">Katalog</a>
+        <a href="#daftar-harga" class="nav-link">Daftar Harga</a>
+        <a href="#lokasi" class="nav-link">Alamat &amp; Jam Buka</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="store-status-pill" id="header-status-pill" title="Status Operasional Warung">
+          <span class="status-dot"></span>
+          <span id="header-status-text">Cek Jam...</span>
+        </span>
+
+        <button type="button" class="cart-btn" id="open-cart-btn" aria-label="Buka Keranjang Belanja">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-btn-label">Keranjang</span>
+          <span class="cart-badge" id="header-cart-count">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Buka Menu" aria-expanded="false"
+          aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Halaman Beranda (Hero Section) -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span>🏡</span> Belanja Kebutuhan Pokok Jadi Lebih Praktis
+          </div>
+          <h1>Kebutuhan Dapur Lengkap, <span class="text-highlight">Harga Warung</span> Tetap Hemat</h1>
+          <p class="hero-desc">
+            Cek stok beras, minyak goreng, telur, gula, hingga bumbu dapur di <strong>Toko Hilma Jaya 2</strong>
+            langsung dari HP Anda. Pilih barangnya, masukkan keranjang, dan pesan cepat lewat WhatsApp!
+          </p>
+
+          <div class="hero-cta">
+            <a href="#katalog" class="btn btn-primary">
+              <span>🛍️</span> Belanja Sekarang
+            </a>
+            <a href="#daftar-harga" class="btn btn-outline">
+              <span>📋</span> Lihat Daftar Harga
+            </a>
+          </div>
+
+          <div class="hero-features">
+            <div class="hero-feature-item">
+              <span class="hf-icon">✅</span>
+              <div>
+                <strong>Harga Jujur &amp; Transparan</strong>
+                <small>Sesuai harga warung harian</small>
+              </div>
+            </div>
+            <div class="hero-feature-item">
+              <span class="hf-icon">🚚</span>
+              <div>
+                <strong>Bisa Antar atau Ambil</strong>
+                <small>Area Kalirejo &amp; sekitarnya</small>
+              </div>
+            </div>
+            <div class="hero-feature-item">
+              <span class="hf-icon">💬</span>
+              <div>
+                <strong>Order Praktis via WA</strong>
+                <small>Tanpa daftar akun ribet</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-card">
+            <img src="assets/images/hero-warung.jpg"
+              alt="Suasana Warung Sembako Toko Hilma Jaya 2 yang rapi dan lengkap" class="hero-image" id="hero-image"
+              onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='flex';" />
+            <div class="hero-fallback" id="hero-fallback" style="display: none;">
+              <div class="fallback-emoji">🏪</div>
+              <p>Toko Hilma Jaya 2</p>
+              <span>Beras • Minyak • Telur • Gula • Bumbu</span>
+            </div>
+
+            <div class="hero-floating-badge">
+              <span class="badge-icon">⚡</span>
+              <div>
+                <strong>Siap Antar Cepat</strong>
+                <small id="hero-open-note">Buka setiap hari mulai 06.00 WIB</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlight Keunggulan Warung -->
+    <section class="highlights-strip" aria-label="Keunggulan Toko Hilma Jaya 2">
+      <div class="container highlights-grid">
+        <div class="highlight-box">
+          <span class="hb-icon">🌾</span>
+          <div>
+            <h3>Beras &amp; Sembako Fresh</h3>
+            <p>Stok baru rutin datang, kualitas terjaga &amp; bersih.</p>
+          </div>
+        </div>
+        <div class="highlight-box">
+          <span class="hb-icon">🏷️</span>
+          <div>
+            <h3>Harga Eceran &amp; Dus</h3>
+            <p>Beli satuan atau grosir dus-dusan tetap hemat.</p>
+          </div>
+        </div>
+        <div class="highlight-box">
+          <span class="hb-icon">📱</span>
+          <div>
+            <h3>Cek Harga Real-Time</h3>
+            <p>Tidak perlu bolak-balik tanya harga sebelum beli.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2, 3, 5. Pencarian, Kategori & Katalog Barang -->
+    <section class="section catalog-section" id="katalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Katalog Produk</span>
+            <h2>Belanja Kebutuhan Sembako</h2>
+            <p>Cari barang yang Anda butuhkan atau pilih berdasarkan kategori di bawah ini.</p>
+          </div>
+          <div class="catalog-controls-right">
+            <label for="sort-select" class="sr-only">Urutkan produk</label>
+            <select id="sort-select" class="sort-select" aria-label="Urutkan produk">
+              <option value="default">Urutan: Rekomendasi</option>
+              <option value="price-asc">Harga: Termurah</option>
+              <option value="price-desc">Harga: Termahal</option>
+              <option value="name-asc">Nama: A - Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 5. Pencarian Barang -->
+        <div class="search-bar-wrap">
+          <div class="search-input-box">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="search-input" class="search-input"
+              placeholder="Cari beras, minyak goreng, telur, gula, indomie, sabun..."
+              aria-label="Cari barang sembako" />
+            <button type="button" id="clear-search-btn" class="clear-search-btn" aria-label="Hapus pencarian"
+              hidden>&times;</button>
+          </div>
+          <div class="search-meta" id="search-meta">Menampilkan semua produk</div>
+        </div>
+
+        <!-- 3. Kategori Barang -->
+        <div class="category-scroll-wrap">
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Kategori Barang Sembako">
+            <!-- Diisi otomatis oleh JavaScript -->
+          </div>
+        </div>
+
+        <!-- 2. Grid Katalog Barang -->
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <!-- Diisi otomatis oleh JavaScript -->
+        </div>
+
+        <!-- Empty State saat pencarian tidak ditemukan -->
+        <div class="empty-state" id="catalog-empty" hidden>
+          <div class="empty-icon">🔍</div>
+          <h3>Produk Tidak Ditemukan</h3>
+          <p>Maaf, barang dengan kata kunci tersebut belum tersedia atau coba kata kunci lain.</p>
+          <button type="button" class="btn btn-primary" id="reset-filter-btn">Tampilkan Semua Produk</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Daftar Harga Produk (Tabel Lengkap & Mudah Dipindai) -->
+    <section class="section price-list-section" id="daftar-harga">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Daftar Harga Terbaru</span>
+            <h2>Tabel Daftar Harga Sembako</h2>
+            <p>Ringkasan lengkap harga produk per satuan/kemasan agar mudah dibandingkan.</p>
+          </div>
+          <div class="price-list-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="print-pricelist-btn">
+              <span>🖨️</span> Cetak / Simpan PDF
+            </button>
+          </div>
+        </div>
+
+        <div class="price-table-card">
+          <div class="table-responsive">
+            <table class="price-table" aria-label="Daftar Harga Produk Toko Hilma Jaya 2">
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Nama Produk</th>
+                  <th>Kategori</th>
+                  <th>Satuan / Kemasan</th>
+                  <th>Harga</th>
+                  <th>Status</th>
+                  <th class="no-print">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="price-table-body">
+                <!-- Diisi otomatis oleh JavaScript -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Informasi Alamat dan Jam Buka Warung -->
+    <section class="section store-info-section" id="lokasi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Info Warung</span>
+            <h2>Alamat &amp; Jam Buka Toko Hilma Jaya 2</h2>
+            <p>Kunjungi langsung warung kami atau pesan antar untuk area sekitar.</p>
+          </div>
+        </div>
+
+        <div class="store-info-grid">
+          <div class="info-card">
+            <div class="info-card-head">
+              <span class="info-icon">📍</span>
+              <div>
+                <h3>Lokasi Toko Hilma Jaya 2</h3>
+                <span class="info-sub" id="store-owner-text">Warung Sembako Lengkap &amp; Terdekat</span>
+              </div>
+            </div>
+
+            <div class="info-details">
+              <div class="info-row">
+                <strong>Alamat Lengkap:</strong>
+                <p id="store-address-text"></p>
+              </div>
+              <div class="info-row">
+                <strong>Layanan Antar:</strong>
+                <p id="store-delivery-text"></p>
+              </div>
+              <div class="info-row">
+                <strong>WhatsApp Warung:</strong>
+                <p><a href="#" id="store-wa-link" class="inline-link" target="_blank" rel="noopener"></a></p>
+              </div>
+            </div>
+
+            <div class="info-actions">
+              <a href="#" id="maps-link-btn" class="btn btn-primary" target="_blank" rel="noopener">
+                <span>🗺️</span> Buka Google Maps
+              </a>
+              <a href="#" id="direct-wa-btn" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                <span>💬</span> Tanya Pemilik via WA
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card hours-card">
+            <div class="info-card-head">
+              <span class="info-icon">🕒</span>
+              <div>
+                <h3>Jam Operasional</h3>
+                <span class="status-badge-large" id="store-status-badge">Memeriksa jam buka...</span>
+              </div>
+            </div>
+
+            <ul class="hours-list" id="hours-list">
+              <!-- Diisi otomatis oleh JavaScript -->
+            </ul>
+
+            <div class="hours-note">
+              <strong>Catatan Pemesanan Online:</strong>
+              <p>Pesanan melalui WhatsApp di luar jam buka akan diproses segera saat warung kembali buka esok pagi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-logo" aria-hidden="true">🛒</span>
+          <div class="brand-text">
+            <span class="brand-name">Toko Hilma Jaya 2</span>
+            <span class="brand-sub">Warung Sembako</span>
+          </div>
+        </div>
+        <p>Membantu warga sekitar memenuhi kebutuhan pokok harian di Kec. Kalirejo, Kab. Lampung Tengah dengan harga
+          terjangkau, stok lengkap, dan pemesanan mudah via WhatsApp.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Menu Cepat</h4>
+        <a href="#beranda">Beranda</a>
+        <a href="#katalog">Katalog Barang</a>
+        <a href="#daftar-harga">Daftar Harga</a>
+        <a href="#lokasi">Alamat &amp; Jam Buka</a>
+      </div>
+
+      <div class="footer-team">
+        <h4>Tim Proyek Website (Kelompok 9)</h4>
+        <ul>
+          <li><strong>Anggota 1:</strong> Survei warung, wawancara pemilik &amp; data produk</li>
+          <li><strong>Anggota 2:</strong> Perancangan desain website &amp; UI/UX</li>
+          <li><strong>Anggota 3:</strong> Pengembangan website &amp; pengujian fitur</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="current-year"></span> Toko Hilma Jaya 2 – Warung Sembako. Dibuat untuk mendukung usaha
+          lokal.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 9. Floating Mobile Cart Bar -->
+  <div class="mobile-cart-bar" id="mobile-cart-bar" hidden>
+    <button type="button" class="mobile-cart-trigger" id="mobile-cart-trigger">
+      <div class="mcb-left">
+        <span class="mcb-count" id="mobile-cart-count">0 item</span>
+        <span class="mcb-total" id="mobile-cart-total">Rp 0</span>
+      </div>
+      <span class="mcb-cta">Lihat Keranjang &rarr;</span>
+    </button>
+  </div>
+
+  <!-- 6 & 7. Drawer Keranjang Belanja & Pemesanan WhatsApp -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title"
+    hidden>
+    <div class="cart-drawer-header">
+      <div>
+        <h2 id="cart-drawer-title">🛒 Keranjang Belanja</h2>
+        <p class="cart-subtitle" id="cart-subtitle">0 barang dipilih</p>
+      </div>
+      <button type="button" class="close-drawer-btn" id="close-cart-btn" aria-label="Tutup Keranjang">&times;</button>
+    </div>
+
+    <div class="cart-drawer-body">
+      <!-- Daftar Item Keranjang -->
+      <div id="cart-items-container" class="cart-items-list">
+        <!-- Diisi otomatis oleh JavaScript -->
+      </div>
+
+      <!-- Keranjang Kosong -->
+      <div id="cart-empty-state" class="cart-empty-state">
+        <div class="empty-cart-icon">🧺</div>
+        <h3>Keranjang Masih Kosong</h3>
+        <p>Silakan pilih kebutuhan sembako di katalog untuk mulai memesan.</p>
+        <button type="button" class="btn btn-primary" id="browse-from-cart-btn">Pilih Barang Sekarang</button>
+      </div>
+
+      <!-- Form Pemesanan WhatsApp -->
+      <form id="checkout-form" class="checkout-form" hidden>
+        <div class="cart-summary-box">
+          <div class="summary-row">
+            <span>Total Barang</span>
+            <strong id="summary-total-qty">0 pcs</strong>
+          </div>
+          <div class="summary-row total-row">
+            <span>Estimasi Total</span>
+            <strong id="summary-total-price">Rp 0</strong>
+          </div>
+          <small class="summary-note">*Pembayaran dilakukan saat barang diterima (COD) atau transfer/QRIS di
+            warung.</small>
+        </div>
+
+        <h3 class="checkout-heading">Data Pemesanan WhatsApp</h3>
+
+        <div class="form-group">
+          <label for="customer-name">Nama Pemesan <span class="required">*</span></label>
+          <input type="text" id="customer-name" required placeholder="Contoh: Ibu Ani / Pak Budi" />
+        </div>
+
+        <div class="form-group">
+          <label for="customer-phone">Nomor HP / WhatsApp</label>
+          <input type="tel" id="customer-phone" placeholder="Contoh: 0857xxxx (opsional)" />
+        </div>
+
+        <div class="form-group">
+          <label>Metode Pengambilan <span class="required">*</span></label>
+          <div class="radio-group">
+            <label class="radio-card">
+              <input type="radio" name="delivery-method" value="Antar ke Rumah" checked />
+              <span>🚚 Antar ke Rumah</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="delivery-method" value="Ambil di Warung" />
+              <span>🏪 Ambil di Warung</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group" id="address-group">
+          <label for="customer-address">Alamat Lengkap / Blok / RT-RW <span class="required">*</span></label>
+          <textarea id="customer-address" rows="2" placeholder="Contoh: Kali Dadi, Kec. Kalirejo (pagar hijau)"
+            required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="order-notes">Catatan Tambahan</label>
+          <textarea id="order-notes" rows="2" placeholder="Contoh: Antar jam 4 sore, telur pilih yang besar"></textarea>
+        </div>
+
+        <div class="checkout-actions">
+          <button type="submit" class="btn btn-whatsapp btn-block">
+            <span>💬</span> Kirim Pesanan via WhatsApp
+          </button>
+          <div class="secondary-cart-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="copy-order-btn">📋 Salin Teks Pesanan</button>
+            <button type="button" class="btn btn-danger-ghost btn-sm" id="clear-cart-btn">🗑️ Kosongkan</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>
